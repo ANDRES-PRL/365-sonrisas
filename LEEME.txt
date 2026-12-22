@@ -1,0 +1,1 @@
+Sube estos cuatro archivos a la raíz de un repositorio público de GitHub. En Settings > Pages, selecciona Deploy from a branch, main y /(root). La URL será https://TU_USUARIO.github.io/NOMBRE_REPOSITORIO/. Esta es una versión inicial con 7 frases por categoría, no 365. Sin notificaciones push todavía.
